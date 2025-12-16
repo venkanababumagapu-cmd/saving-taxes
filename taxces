@@ -1,0 +1,9 @@
+def saving_taxes():
+    T = int(input())   # number of test cases
+    for _ in range(T):
+        X, Y = map(int, input().split())
+        invest = X - Y   # minimum investment needed
+        print(invest)
+
+if __name__ == "__main__":
+    saving_taxes()
